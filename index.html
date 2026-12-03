@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Role Based UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="login">
+    <h1>Role-Based UI</h1>
+    <p>Login to access your dashboard</p>
+
+    <input type="email" id="email" placeholder="Enter email">
+    <input type="password" id="password" placeholder="Enter password">
+
+    <button onclick="loginUser()">Login</button>
+    <p id="error"></p>
+
+    <small>Admin: admin@gmail.com / admin123</small><br>
+    <small>User: user@gmail.com / user123</small>
+</div>
+
+<div class="dashboard" id="dashboard" style="display:none">
+    <h1 id="welcome"></h1>
+    <h2 id="role"></h2>
+    <div id="content"></div>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
